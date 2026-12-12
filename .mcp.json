@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "recall": {
+      "command": "/Applications/Recall.app/Contents/MacOS/recall-mcp"
+    }
+  }
+}

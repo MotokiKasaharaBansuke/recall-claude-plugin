@@ -1,0 +1,12 @@
+{
+  "name": "recall-koromo",
+  "displayName": "Recall",
+  "description": "Search and read the meetings Recall transcribed on your Mac: conversations, summaries, action items, notes and your second brain.",
+  "version": "1.0.0",
+  "author": { "name": "KOROMO K.K.", "url": "https://koromo.io/" },
+  "homepage": "https://recall.koromo.io/en/",
+  "repository": "https://github.com/MotokiKasaharaBansuke/recall-claude-plugin",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": ["meeting", "transcription", "notes", "memory", "mac"]
+}
