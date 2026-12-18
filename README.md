@@ -1,24 +1,30 @@
-# Recall
+# Koromo Meeting Notes
 
-Recall is a Mac app that transcribes your meetings and calls on the Mac itself and keeps the record there. This plugin connects Claude to the MCP server that ships inside Recall.app, so Claude can search your past conversations, read their summaries and action items, look up dated decisions about a company or person, read your notes, and check your own decisions and ways of writing before it drafts a reply.
+Connect Claude Code or Cowork on macOS to Recall by KOROMO K.K. Search meeting transcripts, summaries, action items and notes, or look up past decisions before drafting a reply. This plugin runs locally and is unavailable in claude.ai chat.
 
 ## Install
 
-In Claude Code:
+1. Install [Recall](https://recall.koromo.io/en/) in /Applications. Check the [connection requirements](https://recall.koromo.io/en/help/external-tools/).
+2. In Recall, open Settings › Connections and turn on "Allow reading records".
+3. In Claude Code, run the following command.
 
 ```
 /plugin install recall-koromo --marketplace MotokiKasaharaBansuke/recall-claude-plugin
 ```
 
-## Before you install
+Try asking Claude to find the action items from your last meeting. Content Claude reads goes to Anthropic as part of the conversation. Recall logs every tool call. Turning off reading blocks the next call.
 
-- macOS only. Install Recall from https://recall.koromo.io/en/ into /Applications.
-- In Recall, open Settings › Connections and turn on "Allow reading records" (Recall Pro).
-- What Claude reads is sent to Anthropic. Every read is logged in Settings › Connections, and turning the switch off applies from the next read.
-- Records and notes are read only. Memory (your second brain) and names in Connections can be changed only when you turn on their own switches in Recall.
+## What the tools can change
 
-The plugin contains no server code. It starts `/Applications/Recall.app/Contents/MacOS/recall-mcp`, which is updated with the app. It runs in Claude Code and in Cowork on your Mac, not in claude.ai chat.
+The 18 read tools can retrieve meeting records, events, notes, attachment text, connections, Memory and workflow results. No tool edits recordings, transcripts, summaries, action items or notes.
 
-Privacy policy: https://recall.koromo.io/en/legal/privacy/ · Help: https://recall.koromo.io/en/help/external-tools/ · Contact: recall@support.koromo.io
+Four tools can request changes through the Recall app. If the app is closed, requests can wait in a queue.
 
-This repository holds only the plugin definition (MIT License). Recall itself is not open source.
+- Enable Memory changes to add a decision or preference, resolve a pending item, or hide an item from AI access. You can restore hidden items in Recall. Some additions require review. Only the app can approve items that contain instructions to act.
+- Enable name changes in Connections to correct names or merge confirmed entries. Changing a type or company requires additional permission.
+
+The local MCP server makes no network requests of its own. The bundled shell script starts only `/Applications/Recall.app/Contents/MacOS/recall-mcp`, which updates with Recall.
+
+[Privacy](https://recall.koromo.io/en/legal/privacy/) · [Help](https://recall.koromo.io/en/help/external-tools/) · recall@support.koromo.io
+
+The plugin configuration and launcher are MIT licensed. Recall itself is distributed separately.

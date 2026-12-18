@@ -1,6 +1,6 @@
 {
   "name": "recall-koromo",
-  "description": "Recall for Claude Code and Cowork: read the meetings Recall transcribed on your Mac.",
+  "description": "Search Recall meetings and notes on your Mac. Separate permissions let Claude update Memory and correct names in Connections.",
   "owner": {
     "name": "KOROMO K.K.",
     "url": "https://koromo.io/"
@@ -9,7 +9,7 @@
     {
       "name": "recall-koromo",
       "source": "./",
-      "description": "Search and read the meetings Recall transcribed on your Mac."
+      "description": "Search Recall meetings and notes on your Mac. Separate permissions let Claude update Memory and correct names in Connections."
     }
   ]
 }
