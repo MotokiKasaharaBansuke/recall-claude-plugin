@@ -1,8 +1,8 @@
 {
   "name": "recall-koromo",
-  "displayName": "Recall",
-  "description": "Search and read the meetings Recall transcribed on your Mac: conversations, summaries, action items, notes and your second brain.",
-  "version": "1.0.0",
+  "displayName": "Koromo Meeting Notes",
+  "description": "Search Recall meetings and notes on your Mac. Separate permissions let Claude update Memory and correct names in Connections.",
+  "version": "1.0.1",
   "author": { "name": "KOROMO K.K.", "url": "https://koromo.io/" },
   "homepage": "https://recall.koromo.io/en/",
   "repository": "https://github.com/MotokiKasaharaBansuke/recall-claude-plugin",

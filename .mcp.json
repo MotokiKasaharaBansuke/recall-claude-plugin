@@ -1,7 +1,8 @@
 {
   "mcpServers": {
     "recall": {
-      "command": "/Applications/Recall.app/Contents/MacOS/recall-mcp"
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/start.sh"]
     }
   }
 }
